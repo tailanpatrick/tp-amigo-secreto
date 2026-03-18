@@ -1,26 +1,24 @@
-import type { Metadata } from "next";
-import "./globals.css";
-import { Toaster } from "@/components/ui/toaster";
+import type { Metadata } from 'next';
+import './globals.css';
+import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: "Tp Amigo Oculto",
-  description: "Site para sorteio de Amigo Oculto.",
-  icons: 'img/logo.jpg'
+	title: 'Tp Amigo Oculto',
+	description: 'Site para sorteio de Amigo Oculto.',
+	icons: '/img/logo.jpg',
 };
 
 export default function RootLayout({
-  children,
+	children,
 }: Readonly<{
-  children: React.ReactNode;
+	children: React.ReactNode;
 }>) {
-  return (
-    <html lang="en">
-      <body
-        className={`dark bg-background`}
-      >
-        {children}
-        <Toaster/>
-      </body>
-    </html>
-  );
+	return (
+		<html lang="en">
+			<body className={`dark bg-background`}>
+				{children}
+				<Toaster />
+			</body>
+		</html>
+	);
 }
